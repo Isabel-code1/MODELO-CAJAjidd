@@ -1,0 +1,32 @@
+/* --- banner_medio.css --- */
+        #banner {
+            position: relative;
+            width: 912px;
+            height: 63px;
+            margin: 20px auto;
+            border: 1px solid #666;
+            background-color: rgba(184, 187, 187, 0.5);
+            text-align: left;
+            display: flex;
+            align-items: center;
+            padding-left: 20px;
+        }
+
+        #banner .text1,
+        #banner .text2 {
+            display: inline-block;
+            font-weight: bold;
+            border: 1px solid #666;
+            background-color: #d0d3d3;
+            padding: 5px 10px;
+            margin-right: 20px;
+        }
+
+        #banner .text1 {
+            font-size: 20px;
+        }
+
+        #banner .text2 {
+            font-size: 16px;
+        }
+

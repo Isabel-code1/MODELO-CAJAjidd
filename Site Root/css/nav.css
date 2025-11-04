@@ -1,0 +1,19 @@
+/* ==== nav.css ==== */
+        #nav_principal ul {
+            float: right;
+            margin-right: 20px;
+        }
+
+        #nav_principal ul li {
+            display: inline-block;
+            padding: 10px;
+        }
+
+        #nav_principal ul li a {
+            font-size: 15px;
+        }
+
+        #nav_principal ul li.activo a,
+        #nav_principal ul li:hover a {
+            color: blue;
+        }

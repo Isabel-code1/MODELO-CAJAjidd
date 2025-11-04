@@ -1,0 +1,64 @@
+/* ==== columns.css ==== */
+        .col {
+            border: 1px solid #666;
+            background-color: rgba(184, 187, 187, 0.3);
+            margin: 10px;
+            padding: 10px;
+            flex: 1;
+        }
+
+        .col header {
+            margin-bottom: 15px;
+            border-bottom: 1px solid #666;
+        }
+
+        .col header h2 {
+            font-size: 20px;
+        }
+
+        .col header h3 {
+            font-size: 14px;
+        }
+
+        .col article {
+            font-size: 14px;
+            margin-top: 10px;
+            border: 1px dashed #666;
+            padding: 10px;
+        }
+
+        .col article header {
+            margin-bottom: 8px;
+            border-bottom: 1px dashed #666;
+            background-color: rgba(184, 187, 187, 0.5);
+        }
+
+        #noticias {
+            max-width: 250px;
+        }
+
+        #animal_mes {
+            max-width: 600px;
+        }
+
+        .contenedor {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            border: 1px dashed #666;
+            background-color: #a8aaaa;
+            padding: 10px;
+            margin-top: 20px;
+        }
+
+        .imagen img {
+            max-width: 300px;
+            height: auto;
+        }
+
+        .cajon {
+            background-color: #f0f0f0;
+            padding: 15px;
+            border-radius: 8px;
+        }
+   

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="ISO-639"/>
+    <meta name="autor" content="Isabel Diaz">
+    <meta name="description" content="Modelo de caja - Zoológico de Sao Paulo">
+    <meta name="keywords" content="HTML,CSS,JavaScript">
+    <title>Modelo de caja zoo</title>
+    <link href="css/layout.css" rel="stylesheet" media="screen"/>
+    <link href="css/nav.css" rel="stylesheet" media="screen"/>
+    <link href="css/cabecera_galeria.css" rel="stylesheet" media="screen"/>
+    <link href="css/banner_medio.css" rel="stylesheet" media="screen"/>
+    <link href="css/columns.css" rel="stylesheet" media="screen"/>
+    <link href="css/pie_de_pagina.css" rel="stylesheet" media="screen"/>
+    <link href="css/nueva_seccion_flex.css" rel="stylesheet" media="screen"/>
+</head>
+
+<body>
+    <nav id="nav_principal">
+        <ul>
+            <li class="activo"><a href="#">Link</a></li>
+            <li><a href="#">Link</a></li>
+            <li><a href="#">Link</a></li>
+            <li><a href="#">Link</a></li>
+            <li><a href="#">Link</a></li>
+            <li><a href="#">Link</a></li>
+        </ul>
+        <div class="div_clear_both"></div>
+    </nav>
+
+    <div id="contenedor_principal">
+        <header id="zona_galeria">
+            <div>
+                <div class="logo1">
+                    <div>&lt;div&gt;&lt;/div&gt;<br>Logo</div>
+                </div>
+                <form>
+                    <label>&lt;Label&gt; Texto &lt;/Label&gt;</label>
+                    <input type="text" placeholder="Ingrese valor" />
+                    <button>ok</button>
+                </form>
+            </div>
+
+            <div id="galeria">
+                <figure><img alt="imagen" src="assets/imagen1.png"><figcaption>&lt;figcaption&gt;</figcaption></figure>
+                <figure><img alt="imagen" src="assets/imagen1.png"><figcaption>&lt;figcaption&gt;</figcaption></figure>
+                <figure><img alt="imagen" src="assets/imagen1.png"><figcaption>&lt;figcaption&gt;</figcaption></figure>
+                <figure><img alt="imagen" src="assets/imagen1.png"><figcaption>&lt;figcaption&gt;</figcaption></figure>
+                <figure><img alt="imagen" src="assets/imagen1.png"><figcaption>&lt;figcaption&gt;</figcaption></figure>
+                <figure><img alt="imagen" src="assets/imagen1.png"><figcaption>&lt;figcaption&gt;</figcaption></figure>
+                <figure><img alt="imagen" src="assets/imagen1.png"><figcaption>&lt;figcaption&gt;</figcaption></figure>
+                <figure><img alt="imagen" src="assets/imagen1.png"><figcaption>&lt;figcaption&gt;</figcaption></figure>
+        </header>
+
+        <aside id="banner">
+            <h1 class="text1">&lt;h1&gt; Título &lt;/h1&gt;</h1>
+            <h2 class="text2">&lt;h2&gt; Texto informativo &lt;/h2&gt;</h2>
+        </aside>
+
+        <!-- Sección principal con columnas -->
+        <section id="seccion_principal">
+            <!-- Noticias -->
+            <div class="col" id="noticias">
+                <header><h2 class="text2">&lt;h2&gt; Titulo &lt;/h2&gt;</h2></header>
+                <article>
+                    <header><h3>&#60;h3> Subtitulo &#60;/h3></h3></header>
+                  <p>Lorem Ipsum es simplemente el texto de relleno de las imprentas y los archivos de texto<a href="#">[link]</a></p>
+                </article>
+                <article>
+                    <header><h3>&#60;h3> Subtitulo &#60;/h3></h3></header>
+                  <p>Lorem Ipsum es simplemente el texto de relleno de las imprentas y los archivos de texto<a href="#">[link]</a></p>
+                </article>
+                <article>
+                 <header><h3>&#60;h3> Subtitulo &#60;/h3></h3></header>
+                    <p>Lorem Ipsum es simplemente el texto de relleno de las imprentas y los archivos de texto<a href="#">[link]</a></p>
+                </article>
+            </div>
+
+            <!-- Animal del Mes -->
+            <div class="col" id="animal_mes">
+                <header>
+                    <h2>&lt;h2&gt; Titulo &lt;h2&gt;</h2>
+                </header>
+                <figure>
+                    <img src="assets/imagen1.png" alt="">
+                    <figcaption>
+                        &lt; Imagen &gt;
+                    </figcaption>
+                </figure>
+                <p class="description">Lorem Ipsum es simplemente el texto de relleno de las imprentas y los archivos de texto.Loream Ipsum ha sido el texto de relleno
+                    standar de las industrias desde el año 1500, cuando una impresora (N. del T. persona que se dedica a la imprenta) desconocido el usó una galeria de textos y los mezclo de manera que logro hacer un libro de textos<a href="#">[link]</a></p>
+            </div>
+
+            <div class="contenedor">
+                <div class="recuadro">
+                  <h2>&lt;h2&gt; Titulo &lt;/h2&gt;</h2>
+                  <a href="#">Link</a>
+                  <a href="#">Link</a>
+                  <a href="#">Link</a>
+                  <a href="#">Link</a>
+                </div>
+
+                <aside>
+                  <h2>&lt;h2&gt; aside &lt;/h2&gt;</h2>
+                </aside>
+            </div>
+
+        </section>
+    </div>
+
+    <footer id="footer_principal">
+        <section class="content_principal">
+            <div class="logo">
+                 <h2>&lt;div&gt; Logo &lt;div&gt;</h2>
+            </div>
+            
+            <address>Dirección<br>Información adicional</address>
+            <blockquote>
+                <p>Lorem ipsum es simplemente el texto de relleno...</p>
+                <h3>Johanna Díaz</h3>
+            </blockquote>
+            <small>Johanna Isabel Díaz Dueñes - Ficha 3118302 - SENA</small>
+        </section>
+    </footer>
+</body>
+</html>
+
+    
+
+
+    
+   
